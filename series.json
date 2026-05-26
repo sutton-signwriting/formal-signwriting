@@ -1,7 +1,7 @@
 {
   "slug": "formal-signwriting",
   "title": "Formal SignWriting",
-  "subtitle": "Plain-text encodings, grammar, search, layout, rendering, styling, authority, and implementation of written sign text",
+  "subtitle": "Plain-text encodings, grammar, search, layout, rendering, styling, stewardship, and implementation of written sign text",
   "description": "The technical text-model series for Formal SignWriting: FSW, SWU, signboxes, grammar, search, layout, rendering, styling, implementation practice, and the boundary between computational validity and linguistic judgment.",
   "accepting_entries": true,
   "kind": "technical-and-publication-series",

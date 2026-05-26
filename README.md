@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-green.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Platform](https://img.shields.io/badge/platform-Sutton%20SignWriting-blueviolet)](https://doi.org/10.5281/zenodo.20041043)
 
-*Technical papers on sign text, FSW, SWU, signboxes, grammar, search, layout, rendering, styling, authority, and implementation practice*
+*Technical papers on sign text, FSW, SWU, signboxes, grammar, search, layout, rendering, styling, stewardship, and implementation practice*
 
 This repository contains the technical publication series for modeling sign text so that it can be stored, searched, checked, laid out, rendered, and processed by software without losing the written form. It also states the boundary between computational validity and linguistic judgment.
 
@@ -57,7 +57,7 @@ Then continue into the rest of the technical sequence:
 - [Rendering Formal SignWriting](entries/rendering-formal-signwriting/essay.md) - SVG, fonts, layout, and output models
 - [Styling Signs](entries/styling-signs/essay.md) - style string and presentation markup
 - [Formal SignWriting in Practice](entries/formal-signwriting-in-practice/essay.md) - libraries, datasets, transformations, implementation pathways, and encoding history
-- [Encoding Stewardship and Stability](entries/encoding-authority-and-stability/essay.md) - technical coherence, computational validity, linguistic judgment, practical finality, and forkability
+- [Encoding Stewardship and Stability](entries/encoding-stewardship-and-stability/essay.md) - technical coherence, computational validity, linguistic judgment, practical finality, and forkability
 
 ## Repository Files
 
